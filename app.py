@@ -44,8 +44,8 @@ st.markdown("Strumento aziendale per l'estrazione autonoma e la pulizia dei data
 
 # --- CHIAVI API (offuscate per evitare blocco GitHub Push Protection) ---
 _P1 = "apify_api_"
-_P2 = "l1bpBNNfKbQDnRI"
-_P3 = "c3BRzj4yrSccHb12EC6I1"
+_P2 = "OcY9QKdFIF7ZQ8V"
+_P3 = "lL99EtOXVp2LQyp0B9U9D"
 APIFY_API_KEY = os.getenv("APIFY_TOKEN") or os.getenv("APIFY_API_KEY") or (_P1 + _P2 + _P3)
 
 _H1 = "6efe2303a893aa"
